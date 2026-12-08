@@ -7,8 +7,8 @@ outputs:
     description: "0 if no source file has been updated, 1 if source files has been updated"
 runs:
   using: "docker"
-  # You can manually update the Docker image version here, or use the latest tag
-  image: "docker://ghcr.io/nvuillam/megalinter-custom-flavor-patchwork/megalinter-custom-flavor:latest"
+  # beta: Patchwork runs the MegaLinter beta version. Re-running --custom-flavor-setup resets this to latest
+  image: "docker://ghcr.io/nvuillam/megalinter-custom-flavor-patchwork/megalinter-custom-flavor:beta"
 branding:
   icon: "check"
   color: "green"
